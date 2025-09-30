@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="User" load_steps=4 format=3 uid="uid://2sfglxrntedi"]
+
+[ext_resource type="Script" uid="uid://dgwrufrfog8mw" path="res://scripts/user.gd" id="1_jhde2"]
+[ext_resource type="Script" uid="uid://ddc3rn1qomkx3" path="res://scripts/task_data.gd" id="2_cxuap"]
+[ext_resource type="Resource" uid="uid://cdlav80okq6c8" path="res://resources/tasks/ela_homework_task.tres" id="3_cxuap"]
+
+[resource]
+script = ExtResource("1_jhde2")
+user_name = "Other User"
+task_list = Array[ExtResource("2_cxuap")]([ExtResource("3_cxuap")])
+metadata/_custom_type_script = "uid://dgwrufrfog8mw"

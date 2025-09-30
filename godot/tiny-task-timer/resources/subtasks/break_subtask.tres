@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="SubtaskData" load_steps=3 format=3 uid="uid://x40g6a4bhcut"]
+
+[ext_resource type="Texture2D" uid="uid://b362scsdqdt3p" path="res://icon.svg" id="1_nx2ik"]
+[ext_resource type="Script" uid="uid://cuoee7lrfqioo" path="res://scripts/subtask_data.gd" id="2_c0rh1"]
+
+[resource]
+script = ExtResource("2_c0rh1")
+task_name = "Break"
+icon = ExtResource("1_nx2ik")
+metadata/_custom_type_script = "uid://cuoee7lrfqioo"

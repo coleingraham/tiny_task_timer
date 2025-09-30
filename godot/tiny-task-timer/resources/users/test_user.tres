@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="User" load_steps=5 format=3 uid="uid://vsjng441q02n"]
+
+[ext_resource type="Script" uid="uid://dgwrufrfog8mw" path="res://scripts/user.gd" id="1_qs452"]
+[ext_resource type="Script" uid="uid://ddc3rn1qomkx3" path="res://scripts/task_data.gd" id="2_kf8cx"]
+[ext_resource type="Resource" uid="uid://b0n3hcxc777wj" path="res://resources/tasks/math_homework.tres" id="3_ubp3b"]
+[ext_resource type="Resource" uid="uid://cdlav80okq6c8" path="res://resources/tasks/ela_homework_task.tres" id="4_o1kuc"]
+
+[resource]
+script = ExtResource("1_qs452")
+user_name = "Test User"
+task_list = Array[ExtResource("2_kf8cx")]([ExtResource("3_ubp3b"), ExtResource("4_o1kuc")])
+metadata/_custom_type_script = "uid://dgwrufrfog8mw"

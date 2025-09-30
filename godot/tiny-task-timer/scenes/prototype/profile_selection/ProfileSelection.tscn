@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3 uid="uid://bh4im4ex7m3j8"]
+
+[ext_resource type="Script" uid="uid://dfhbl1yry678s" path="res://scenes/prototype/profile_selection/profile_selection.gd" id="1_t5vdo"]
+
+[node name="ProfileSelection" type="MarginContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_t5vdo")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TitleRichTextLabel" type="RichTextLabel" parent="VBoxContainer"]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+text = "Tiny Task Tracker"
+horizontal_alignment = 1
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ProfileVBoxContainer" type="VBoxContainer" parent="VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="NewProfileButton" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "New Profile"
+
+[connection signal="pressed" from="VBoxContainer/NewProfileButton" to="." method="_on_new_profile_button_pressed"]

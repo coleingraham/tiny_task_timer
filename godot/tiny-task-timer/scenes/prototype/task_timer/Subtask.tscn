@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1teqkh3pk5u"]
+
+[ext_resource type="Script" uid="uid://cogtfdfdgg5tr" path="res://scenes/prototype/task_timer/subtask.gd" id="1_ohxda"]
+[ext_resource type="Resource" uid="uid://x40g6a4bhcut" path="res://resources/subtasks/break_subtask.tres" id="2_4pj3e"]
+
+[node name="Subtask" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_ohxda")
+data = ExtResource("2_4pj3e")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="TextEdit" type="Label" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="StartButton" type="Button" parent="HBoxContainer"]
+layout_mode = 2
+text = "Start"
+
+[connection signal="pressed" from="HBoxContainer/StartButton" to="." method="_on_start_button_pressed"]

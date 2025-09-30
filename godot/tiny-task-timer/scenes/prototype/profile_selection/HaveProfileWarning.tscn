@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://dkaapeo3h2c5n"]
+
+[ext_resource type="Script" uid="uid://x3iin3cd6ihe" path="res://scenes/prototype/profile_selection/have_profile_warning.gd" id="1_worfp"]
+
+[node name="HaveProfileWarning" type="CenterContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_worfp")
+
+[node name="Panel" type="Panel" parent="."]
+custom_minimum_size = Vector2(225, 125)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Profile already exists."
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+text = "OK"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]

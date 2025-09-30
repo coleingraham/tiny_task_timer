@@ -1,0 +1,85 @@
+[gd_resource type="SpriteFrames" load_steps=13 format=3 uid="uid://dy3svpr71fc3v"]
+
+[ext_resource type="Texture2D" uid="uid://60qikyadac1x" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0429.png" id="1_nntws"]
+[ext_resource type="Texture2D" uid="uid://blwh37vejy5b" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0456.png" id="2_y6423"]
+[ext_resource type="Texture2D" uid="uid://crtm5eeqju5vw" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0483.png" id="3_nmjrk"]
+[ext_resource type="Texture2D" uid="uid://c4spekqf4xlg7" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0428.png" id="4_2t87j"]
+[ext_resource type="Texture2D" uid="uid://dpcn5keqsfscv" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0455.png" id="5_xm6lb"]
+[ext_resource type="Texture2D" uid="uid://esxfpsy651j" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0482.png" id="6_jkfvk"]
+[ext_resource type="Texture2D" uid="uid://dfto88bupqsc" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0431.png" id="7_uxpa2"]
+[ext_resource type="Texture2D" uid="uid://bmk8bvj0yp2yw" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0458.png" id="8_qrsss"]
+[ext_resource type="Texture2D" uid="uid://cducbl2p6fll2" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0485.png" id="9_70l0h"]
+[ext_resource type="Texture2D" uid="uid://5y5y403i5e3" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0430.png" id="10_3s3wx"]
+[ext_resource type="Texture2D" uid="uid://cde04jt4xxpea" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0457.png" id="11_b8lun"]
+[ext_resource type="Texture2D" uid="uid://du7yaseb12i65" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0484.png" id="12_nme6b"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nntws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_y6423")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_nntws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nmjrk")
+}],
+"loop": true,
+"name": &"down",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_2t87j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xm6lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2t87j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jkfvk")
+}],
+"loop": true,
+"name": &"left",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_uxpa2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_qrsss")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_uxpa2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_70l0h")
+}],
+"loop": true,
+"name": &"right",
+"speed": 2.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_3s3wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b8lun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3s3wx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nme6b")
+}],
+"loop": true,
+"name": &"up",
+"speed": 2.0
+}]

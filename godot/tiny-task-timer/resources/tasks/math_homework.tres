@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="TaskData" load_steps=4 format=3 uid="uid://b0n3hcxc777wj"]
+
+[ext_resource type="Script" uid="uid://ddc3rn1qomkx3" path="res://scripts/task_data.gd" id="1_qimxy"]
+[ext_resource type="Script" uid="uid://cuoee7lrfqioo" path="res://scripts/subtask_data.gd" id="2_jnky3"]
+[ext_resource type="Resource" uid="uid://cssuha0aq3q38" path="res://resources/subtasks/nhm_subtask.tres" id="3_qqdyr"]
+
+[resource]
+script = ExtResource("1_qimxy")
+task_name = "Math Homework"
+subtasks = Array[ExtResource("2_jnky3")]([ExtResource("3_qqdyr")])
+metadata/_custom_type_script = "uid://ddc3rn1qomkx3"
