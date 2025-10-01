@@ -5,7 +5,8 @@ extends Control
 var editor_scene = preload("res://scenes/prototype/task_editor/TaskEditRow.tscn")
 var profile_scene = preload("res://scenes/prototype/profile_selection/ProfileSelection.tscn")
 var choose_selection_scene = preload("res://scenes/prototype/task_selection/TaskSelection.tscn")
-var task_scene = preload("res://scenes/prototype/task_timer/Task.tscn")
+#var task_scene = preload("res://scenes/prototype/task_timer/Task.tscn")
+var task_scene = preload("res://scenes/v1/task_map/TestMap.tscn")
 
 var current_scene
 var game_state: GameState

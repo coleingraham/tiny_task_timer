@@ -4,11 +4,12 @@ class_name Utils
 const save_path: String = "user://ttt_save.tres"
 
 
-@warning_ignore("integer_division")
 static func seconds_to_hms(total_seconds: int) -> String:
-	var hours = total_seconds / 3600
-	var minutes = (total_seconds % 3600) / 60
-	var seconds = total_seconds % 60
+	@warning_ignore("integer_division")
+	var hours: int = total_seconds / 3600
+	@warning_ignore("integer_division")
+	var minutes: int = (total_seconds % 3600) / 60
+	var seconds: int = total_seconds % 60
 
 	return "%02d:%02d:%02d" % [hours, minutes, seconds]
 
@@ -18,13 +19,14 @@ static func save_game_state(game_state: GameState):
 	if error != OK:
 		print("Error saving player data: ", error)
 	else:
-		print("Player data saved successfully to: ", save_path)
+		pass
+		# print("Player data saved successfully to: ", save_path)
 
 
 static func load_game_state() -> GameState:
 	if ResourceLoader.exists(save_path):
 		var game_state: GameState = ResourceLoader.load(save_path)
-		print("Player data loaded successfully.")
+		# print("Player data loaded successfully.")
 		return game_state
 	else:
 		print("No player data found at: ", save_path)

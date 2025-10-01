@@ -1,8 +1,6 @@
-[gd_scene load_steps=4 format=3 uid="uid://dwixcjmjr26v3"]
+[gd_scene load_steps=2 format=3 uid="uid://dwixcjmjr26v3"]
 
 [ext_resource type="Script" uid="uid://d022f8ae6v0wa" path="res://scenes/v1/task_map/ui/subtask_selection.gd" id="1_eb7qp"]
-[ext_resource type="Script" uid="uid://cuoee7lrfqioo" path="res://scripts/subtask_data.gd" id="2_7wbsa"]
-[ext_resource type="Resource" uid="uid://cssuha0aq3q38" path="res://resources/subtasks/nhm_subtask.tres" id="3_228e1"]
 
 [node name="SubtaskSelection" type="CenterContainer"]
 anchors_preset = 15
@@ -13,7 +11,6 @@ grow_vertical = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 script = ExtResource("1_eb7qp")
-subtasks = Array[ExtResource("2_7wbsa")]([ExtResource("3_228e1")])
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 layout_mode = 2

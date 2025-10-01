@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=4 uid="uid://cua4u23m5rut5"]
+[gd_scene load_steps=9 format=4 uid="uid://cua4u23m5rut5"]
 
 [ext_resource type="TileSet" uid="uid://cajkcn5dgaj4u" path="res://assets/kenney_rpg-urban-pack/urban_tileset.tres" id="1_cvwqd"]
 [ext_resource type="Script" uid="uid://bo1p1xoak3llu" path="res://scenes/v1/task_map/test_map.gd" id="1_we2aa"]
@@ -7,6 +7,7 @@
 [ext_resource type="TileSet" uid="uid://pbitu35dljjo" path="res://assets/kenney_roguelike-indoors/indoor_tileset.tres" id="3_we2aa"]
 [ext_resource type="PackedScene" uid="uid://bdewarki3be3d" path="res://scenes/v1/task_map/Character.tscn" id="4_m6srm"]
 [ext_resource type="PackedScene" uid="uid://dooucswrr02v8" path="res://scenes/v1/task_map/TaskLocation.tscn" id="4_sq1ow"]
+[ext_resource type="PackedScene" uid="uid://u8er302elwws" path="res://scenes/v1/task_map/ui/HUD.tscn" id="8_i26vq"]
 
 [node name="TestMap" type="Node2D"]
 texture_filter = 1
@@ -73,4 +74,7 @@ zoom = Vector2(4, 4)
 [node name="UICanvasLayer" type="CanvasLayer" parent="."]
 layer = 100
 
+[node name="Hud" parent="UICanvasLayer" instance=ExtResource("8_i26vq")]
+
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="task_finished" from="UICanvasLayer/Hud" to="." method="_on_task_finished"]

@@ -1,6 +1,6 @@
 extends CenterContainer
 
-@export var subtasks: Array[SubtaskData] = []
+@export var task_data: TaskData
 
 signal chose_task
 
@@ -11,8 +11,12 @@ var pos
 
 
 func _ready() -> void:
-	var tmp
-	for subtask in subtasks:
+	var tmp = row_scene.instantiate()
+	tmp.subtask = task_data.break_subtask
+	subtask_container.add_child(tmp)
+	tmp.connect("chose_subtask", _on_chose_subtask)
+	
+	for subtask in task_data.subtasks:
 		tmp = row_scene.instantiate()
 		tmp.subtask = subtask
 		subtask_container.add_child(tmp)

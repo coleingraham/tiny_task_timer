@@ -19,10 +19,11 @@ func add_subtask(subtask):
 	tmp.connect("started", _on_subtask_started)
 	subtask_container.add_child(tmp)
 
+
 func load_subtasks():
-	add_subtask(data.break_subtask)
-	for subtask in data.subtasks:
+	for subtask in data.get_subtasks():
 		add_subtask(subtask)
+
 
 func _ready() -> void:
 	task_name.text = data.task_name
@@ -44,7 +45,9 @@ func _on_timer_timeout() -> void:
 		active_subtask.tick()
 	
 	for child in subtask_container.get_children():
-		print(child.data.task_name, ' ', Utils.seconds_to_hms(child.data.current_time))
+		print(child.data.task_name,
+			  ' ',
+			  Utils.seconds_to_hms(child.data.current_time))
 
 
 func _on_finished_button_pressed() -> void:
