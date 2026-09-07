@@ -2,3 +2,5 @@
 *.swp
 
 .godot
+*.apk
+*.apk.idsig

@@ -1,0 +1,65 @@
+[gd_scene load_steps=2 format=3 uid="uid://1wmwfskpfsow"]
+
+[ext_resource type="Script" uid="uid://br40kur6ms6cd" path="res://scenes/v1/analytics/line_chart.gd" id="1_qe3gr"]
+
+[node name="LineChart" type="GridContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 3
+script = ExtResource("1_qe3gr")
+
+[node name="YLabel" type="Label" parent="."]
+layout_mode = 2
+text = "Y"
+
+[node name="YTickVBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Chart" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Background" type="ColorRect" parent="Chart"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="LineContainer" type="Control" parent="Chart"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="placeholder" type="Control" parent="."]
+layout_mode = 2
+
+[node name="placeholder2" type="Control" parent="."]
+layout_mode = 2
+
+[node name="XTickHBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="placeholder3" type="Control" parent="."]
+layout_mode = 2
+
+[node name="placeholder4" type="Control" parent="."]
+layout_mode = 2
+
+[node name="XLabel" type="Label" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "X"
+horizontal_alignment = 1

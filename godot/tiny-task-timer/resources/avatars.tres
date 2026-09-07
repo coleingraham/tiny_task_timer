@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="AvatarOptions" load_steps=12 format=3 uid="uid://cwhj0ilt3aow6"]
+
+[ext_resource type="Script" uid="uid://crjy45hbgfe6l" path="res://scripts/avatar.gd" id="1_1qb05"]
+[ext_resource type="SpriteFrames" uid="uid://dy3svpr71fc3v" path="res://assets/kenney_rpg-urban-pack/girl_black_hair.tres" id="2_5kj7p"]
+[ext_resource type="Script" uid="uid://dyf0myisibfa4" path="res://scripts/avatar_options.gd" id="2_xwvvr"]
+[ext_resource type="Texture2D" uid="uid://60qikyadac1x" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0429.png" id="3_pbsto"]
+[ext_resource type="SpriteFrames" uid="uid://be8y504gv8rl1" path="res://assets/kenney_rpg-urban-pack/girl_blond_hair.tres" id="4_gdfcx"]
+[ext_resource type="Texture2D" uid="uid://d1w6wmm5iyx7q" path="res://assets/kenney_rpg-urban-pack/girl_blond_hair/tile_0105.png" id="5_5ivef"]
+[ext_resource type="SpriteFrames" uid="uid://bd36fl7vkjp5q" path="res://assets/kenney_rpg-urban-pack/boy_blond_hair.tres" id="6_ljcb6"]
+[ext_resource type="Texture2D" uid="uid://bgjeaqqg42emd" path="res://assets/kenney_rpg-urban-pack/boy_blond_hair/tile_0024.png" id="7_h7xi3"]
+
+[sub_resource type="Resource" id="Resource_vhd3h"]
+script = ExtResource("1_1qb05")
+name = "Girl 1"
+icon = ExtResource("3_pbsto")
+animation = ExtResource("2_5kj7p")
+metadata/_custom_type_script = "uid://crjy45hbgfe6l"
+
+[sub_resource type="Resource" id="Resource_kaoan"]
+script = ExtResource("1_1qb05")
+name = "Girl 2"
+icon = ExtResource("5_5ivef")
+animation = ExtResource("4_gdfcx")
+metadata/_custom_type_script = "uid://crjy45hbgfe6l"
+
+[sub_resource type="Resource" id="Resource_20ihs"]
+script = ExtResource("1_1qb05")
+name = "Boy 1"
+icon = ExtResource("7_h7xi3")
+animation = ExtResource("6_ljcb6")
+metadata/_custom_type_script = "uid://crjy45hbgfe6l"
+
+[resource]
+script = ExtResource("2_xwvvr")
+options = Array[ExtResource("1_1qb05")]([SubResource("Resource_vhd3h"), SubResource("Resource_kaoan"), SubResource("Resource_20ihs")])
+metadata/_custom_type_script = "uid://dyf0myisibfa4"
