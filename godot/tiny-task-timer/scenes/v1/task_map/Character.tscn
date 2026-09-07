@@ -1,7 +1,7 @@
 [gd_scene load_steps=4 format=3 uid="uid://bdewarki3be3d"]
 
 [ext_resource type="Script" uid="uid://b761t5pwelxhb" path="res://scenes/v1/task_map/character.gd" id="1_8hcy0"]
-[ext_resource type="SpriteFrames" uid="uid://dy3svpr71fc3v" path="res://assets/kenney_rpg-urban-pack/girl_black_hair.tres" id="1_dsdxf"]
+[ext_resource type="SpriteFrames" uid="uid://bd36fl7vkjp5q" path="res://assets/kenney_rpg-urban-pack/boy_blond_hair.tres" id="2_sa3ua"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sa3ua"]
 size = Vector2(12, 10)
@@ -11,7 +11,7 @@ texture_filter = 1
 script = ExtResource("1_8hcy0")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
-sprite_frames = ExtResource("1_dsdxf")
+sprite_frames = ExtResource("2_sa3ua")
 animation = &"down"
 autoplay = "down"
 

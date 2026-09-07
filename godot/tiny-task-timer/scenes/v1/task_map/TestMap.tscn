@@ -14,8 +14,6 @@ texture_filter = 1
 script = ExtResource("1_we2aa")
 data = ExtResource("2_i26vq")
 
-[node name="Timer" type="Timer" parent="."]
-
 [node name="BelowPlayer" type="Node2D" parent="."]
 y_sort_enabled = true
 
@@ -76,5 +74,4 @@ layer = 100
 
 [node name="Hud" parent="UICanvasLayer" instance=ExtResource("8_i26vq")]
 
-[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 [connection signal="task_finished" from="UICanvasLayer/Hud" to="." method="_on_task_finished"]

@@ -26,9 +26,11 @@ func current_time() -> int:
 
 
 func previous_time() -> int:
-	var total: int = break_subtask.previous_time
+	if break_subtask.history.size() == 0:
+		return 0
+	var total: int = break_subtask.history[-1]
 	for subtask in subtasks:
-		total += subtask.previous_time
+		total += subtask.history[-1]
 	return total
 
 
@@ -37,3 +39,8 @@ func longest_time() -> int:
 	for subtask in subtasks:
 		total += subtask.longest_time
 	return total
+
+
+func history() -> Array[int]:
+	var out = []
+	return out

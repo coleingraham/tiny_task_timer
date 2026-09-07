@@ -10,8 +10,17 @@ signal done
 @onready var subtask_row = preload("res://scenes/prototype/task_editor/SubtaskEditRow.tscn")
 
 
+func init_new_subtask_history(subtask):
+	if subtask.history.size() != data.break_subtask.history.size():
+		var hist: Array[int] = []
+		for _x in data.break_subtask.history:
+			hist.append(0)
+		subtask.history = hist
+
+
 func add_subtask(subtask):
 	var tmp = subtask_row.instantiate()
+	init_new_subtask_history(subtask)
 	tmp.data = subtask
 	subtask_container.add_child(tmp)
 

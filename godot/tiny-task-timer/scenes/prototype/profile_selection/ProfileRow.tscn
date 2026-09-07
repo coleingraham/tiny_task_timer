@@ -1,6 +1,7 @@
-[gd_scene load_steps=2 format=3 uid="uid://cune3i4u57dw6"]
+[gd_scene load_steps=3 format=3 uid="uid://cune3i4u57dw6"]
 
 [ext_resource type="Script" uid="uid://drhpprdhwd0i6" path="res://scenes/prototype/profile_selection/profile_row.gd" id="1_7jt8t"]
+[ext_resource type="Texture2D" uid="uid://60qikyadac1x" path="res://assets/kenney_rpg-urban-pack/girl_black_hair/tile_0429.png" id="2_7j275"]
 
 [node name="ProfileRow" type="HBoxContainer"]
 anchors_preset = 15
@@ -10,6 +11,13 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
 script = ExtResource("1_7jt8t")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("2_7j275")
+expand_mode = 2
+stretch_mode = 4
 
 [node name="LoadButton" type="Button" parent="."]
 layout_mode = 2

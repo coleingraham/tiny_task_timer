@@ -2,12 +2,24 @@ extends CharacterBody2D
 
 @onready var navigation_agent = $NavigationAgent2D
 @onready var sprite = $AnimatedSprite2D
+@onready var avatars = preload("res://resources/avatars.tres")
 
 const movement_speed = 50.0
 var target
+var avatar_id: int = 0
 
 
-func move_to(pos: Vector2):
+func set_avatar(idx: int) -> void:
+	avatar_id = idx
+	sprite.sprite_frames = avatars.get_anumation(avatar_id)
+	sprite.play("down")
+
+
+func _ready() -> void:
+	set_avatar(avatar_id)
+	
+
+func move_to(pos: Vector2) -> void:
 	target = pos
 
 
@@ -22,7 +34,7 @@ func snap_to_angle(input_vector: Vector2, snap_angle_degrees: float = 90) -> Vec
 	return Vector2(cos(rounded_angle_rad), sin(rounded_angle_rad))
 
 
-func handle_movement():
+func handle_movement() -> void:
 	if target:
 		navigation_agent.target_position = target
 		

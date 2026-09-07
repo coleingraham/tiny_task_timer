@@ -41,13 +41,14 @@ func _on_subtask_started(node):
 
 
 func _on_timer_timeout() -> void:
-	if active_subtask:
-		active_subtask.tick()
-	
-	for child in subtask_container.get_children():
-		print(child.data.task_name,
-			  ' ',
-			  Utils.seconds_to_hms(child.data.current_time))
+	pass
+	#if active_subtask:
+		#active_subtask.tick()
+	#
+	#for child in subtask_container.get_children():
+		#print(child.data.task_name,
+			  #' ',
+			  #Utils.seconds_to_hms(child.data.current_time))
 
 
 func _on_finished_button_pressed() -> void:

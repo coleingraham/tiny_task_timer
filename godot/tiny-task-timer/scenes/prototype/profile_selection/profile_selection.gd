@@ -38,7 +38,7 @@ func populate_profiles():
 		tmp.connect("delete_profile", _on_delete_profile_request)
 
 
-func add_profile(profile_name):
+func add_profile(profile_name, avatar_id):
 	if game_state.user_profiles.has(profile_name):
 		var tmp = profile_exists_scene.instantiate()
 		add_child(tmp)
@@ -46,6 +46,7 @@ func add_profile(profile_name):
 	
 	var profile: User = User.new()
 	profile.user_name = profile_name
+	profile.avatar_id = avatar_id
 	game_state.user_profiles[profile_name] = profile
 	save()
 	populate_profiles()
@@ -68,8 +69,8 @@ func _ready() -> void:
 	populate_profiles()
 
 
-func _on_create_profile(profile_name):
-	add_profile(profile_name)
+func _on_create_profile(profile_name, avatar_id):
+	add_profile(profile_name, avatar_id)
 
 
 func _on_load_profile(user_data):

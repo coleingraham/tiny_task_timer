@@ -6,6 +6,7 @@ extends Control
 signal task_finished
 
 @onready var label = $HBoxContainer/Label
+@onready var timer = $Timer
 
 
 func _process(_delta: float) -> void:
@@ -17,4 +18,12 @@ func _process(_delta: float) -> void:
 
 
 func _on_finished_button_pressed() -> void:
+	if not timer.is_stopped():
+		for x in task.get_subtasks():
+			x.done()
 	emit_signal("task_finished")
+
+
+func _on_timer_timeout() -> void:
+	if subtask:
+		subtask.tick()

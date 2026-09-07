@@ -59,6 +59,7 @@ func do_task(data):
 		
 	var tmp = task_scene.instantiate()
 	tmp.data = data
+	tmp.avatar_id = user_data.avatar_id
 	add_child(tmp)
 	tmp.connect("finished", _on_finished_task)
 	current_scene = tmp
