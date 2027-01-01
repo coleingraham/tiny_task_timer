@@ -7,17 +7,53 @@ extends CharacterBody2D
 const movement_speed = 50.0
 var target
 var avatar_id: int = 0
+var _bubble := Node2D.new()
+var _bubble_icon: Texture2D
 
 
 func set_avatar(idx: int) -> void:
 	avatar_id = idx
 	sprite.sprite_frames = avatars.get_anumation(avatar_id)
-	sprite.play("down")
+	_stand_still()
 
 
 func _ready() -> void:
 	set_avatar(avatar_id)
-	
+	_bubble.z_index = 5
+	_bubble.visible = false
+	_bubble.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	_bubble.position = Vector2(0, -19)
+	_bubble.draw.connect(_draw_bubble)
+	add_child(_bubble)
+
+
+func _stand_still() -> void:
+	sprite.animation = "down"
+	sprite.stop()
+
+
+func set_bubble(icon_id: String) -> void:
+	_bubble.visible = icon_id != ""
+	if icon_id:
+		_bubble_icon = UI.icon(icon_id)
+		_bubble.queue_redraw()
+
+
+func _draw_bubble() -> void:
+	_bubble.draw_colored_polygon(
+		PackedVector2Array([Vector2(-2, 7), Vector2(2, 7), Vector2(0, 11)]), UI.SURFACE)
+	_bubble.draw_circle(Vector2.ZERO, 8, UI.SURFACE, true, -1, true)
+	_bubble.draw_texture_rect(_bubble_icon, Rect2(-5, -5, 10, 10), false, UI.ACCENT)
+
+
+func celebrate() -> void:
+	target = null
+	_stand_still()
+	var tween := create_tween()
+	for i in 5:
+		tween.tween_property(sprite, "position:y", -7.0, 0.16).set_ease(Tween.EASE_OUT)
+		tween.tween_property(sprite, "position:y", 0.0, 0.16).set_ease(Tween.EASE_IN)
+
 
 func move_to(pos: Vector2) -> void:
 	target = pos
@@ -55,8 +91,10 @@ func handle_movement() -> void:
 
 		if navigation_agent.is_navigation_finished():
 			target = null
-			sprite.animation = 'down'
+			_stand_still()
 			return
+
+		sprite.play()
 
 		if navigation_agent.avoidance_enabled:
 			navigation_agent.set_velocity_forced(new_velocity)

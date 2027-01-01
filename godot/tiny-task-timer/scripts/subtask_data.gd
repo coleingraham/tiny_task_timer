@@ -1,35 +1,14 @@
 extends Resource
 class_name SubtaskData
+## One "part" (split) of a quest. Times live in [SessionRecord], keyed by [member uid].
 
+@export var uid: String = ""
 @export var task_name: String
+## Slot in UI.SERIES. Stays with the part so its colour never changes between charts.
+@export var color_idx: int = 0
+## Which spot in the house the avatar walks to while doing this part.
+@export var spot: String = ""
+
+## Legacy (save version 1) fields. SaveMigration moves these into SessionRecords.
 @export var history: Array[int] = []
 @export var longest_time: int = 0
-
-var current_time: int = 0
-
-
-func tick():
-	current_time += 1
-
-
-func done():
-	history.append(current_time)
-	var previous_time = current_time
-	if longest_time > 0:
-		longest_time = max(longest_time, previous_time)
-	else:
-		longest_time = previous_time
-	current_time = 0
-
-
-func peek():
-	print(
-		task_name,
-		' ',
-		current_time,
-		' ',
-		history,
-		' ',
-		longest_time,
-		' ',
-		self)
