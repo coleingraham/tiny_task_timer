@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dim5rjpusijf"]
+
+[ext_resource type="Script" path="res://scenes/v1/main.gd" id="1_main"]
+[ext_resource type="PackedScene" path="res://scenes/v1/task_map/House.tscn" id="2_house"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_main")
+
+[node name="House" parent="." instance=ExtResource("2_house")]
+
+[node name="Screens" type="CanvasLayer" parent="."]
+layer = 10

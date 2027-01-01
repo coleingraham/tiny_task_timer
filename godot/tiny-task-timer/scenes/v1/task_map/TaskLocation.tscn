@@ -1,10 +1,9 @@
-[gd_scene load_steps=4 format=3 uid="uid://dooucswrr02v8"]
+[gd_scene format=3 uid="uid://dooucswrr02v8"]
 
-[ext_resource type="Texture2D" uid="uid://b362scsdqdt3p" path="res://icon.svg" id="1_a8h54"]
 [ext_resource type="Script" uid="uid://dllmr1tjvb2ex" path="res://scenes/v1/task_map/task_location.gd" id="1_qd2tj"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_1wla7"]
-size = Vector2(16, 16)
+size = Vector2(22, 22)
 
 [node name="TaskLocation" type="Node2D"]
 script = ExtResource("1_qd2tj")
@@ -14,11 +13,6 @@ position = Vector2(8, 8)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 shape = SubResource("RectangleShape2D_1wla7")
-
-[node name="Sprite2D" type="Sprite2D" parent="Area2D"]
-modulate = Color(1, 1, 1, 0.19607843)
-scale = Vector2(0.125, 0.125)
-texture = ExtResource("1_a8h54")
 
 [connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
 [connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
