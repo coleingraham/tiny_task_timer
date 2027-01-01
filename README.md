@@ -5,7 +5,7 @@ Each player has quests (Homework) made of parts (Reading, Writing). During a run
 timer tracks every part, compares it with the best run, and saves the result for the stats.
 
 ## Running it
-Open `godot/tiny-task-timer` in Godot 4.6 and press Play.
+Open `godot/tiny-task-timer` in Godot 4.8 and press Play.
 
 Tests: `godot --headless --path godot/tiny-task-timer --script tests/run_tests.gd`
 (run `godot --headless --path godot/tiny-task-timer --import` once first on a fresh clone).
